@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Little Lemon Restaurant</title>
+</head>
+<body>
+    <header>
+       <img src="images/logo1.png" alt="little lemon logo">
+
+     <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#contact">Contact</a></li>
+
+            
+        </ul>
+     </nav>
+    
+    </header>
+
+    <main>
+        <section id="home" class="res">
+            <div class="res-content">
+                <h1>A Taste of the Mediterranean </h1>
+
+                <p> Traditional recipes, fresh ingredients
+            and a modern twist.</p>
+
+            <a href="#booking" class="btn book-btn">Book a Table</a>
+            
+            <a href="#menu" class="btn">Explore Our Menu</a>
+            </div>
+
+             <div class="res-image">
+                <img src="images/frontimage.png" alt="Mediterranean grilled food with fresh lemons and herbs">
+             </div>
+        </section>
+
+        <!-- <section id="menu" class="menu">
+            <h2>Our Specials</h2>
+            
+            <div class="menu-container">
+                <article class="menu-card">
+                    <img src="images/greek-salad.jpg" alt="Fresh Greek salad with feta cheese and olives">
+   
+                <h3>Greek Salad</h3>
+
+                <p>Fresh Vegetables,
+                    Feta Cheese,
+                    Olives and Herbs
+                </p>
+
+                <span>$14</span>
+
+                </article>
+
+                 <article class="menu-card">
+                    <img src="images/lemon-pasta.jpg" alt="Creamy Lemon Pasta with Herbs">
+   
+                <h3>Lemon Pasta</h3>
+
+                <p>Fresh Pasta with Lemon,Herbs and Parmesan
+                </p>
+
+                <span>$18</span>
+                
+                </article>
+
+                 <article class="menu-card">
+                    <img src="images/mediterrenean-mixed-grill.jpg" alt="Mediterranean Grilled Meat with Herbs">
+   
+                <h3>Mixed Grill</h3>
+
+                <p>A Selection of our favourite Mediterranean Meat
+                </p>
+
+                <span>$24</span>
+                
+                </article>
+            </div>
+        </section> -->
+
+        <section class="menu" id="menu">
+            <h2>Explore Our Menu</h2>
+            <p class="menu-intro">
+              Discover our delicious Mediterranean dishes,
+              made with fresh ingredients and traditional flavours.
+            </p>
+            <div class="menu-container">
+
+             <div class="menu-card">
+                 <img src="images/salads.jpg" alt="Fresh Greek salad">
+                 <h3>Fresh Greek Salad</h3>
+                 <p>A refreshing blend of fresh vegetables, olives and feta cheese.</p>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/pasta.jpg" alt="Mediterranean pasta">
+                <h3>Mediterranean Pasta</h3>
+                 <p>Delicious pasta prepared with fresh herbs and rich flavours.</p>
+             </div>
+
+            <div class="menu-card">
+                <img src="images/mediterrenean-mixed-grill.jpg" alt="Mediterranean grilled food">
+                <h3>Grilled Specials</h3>
+                <p>Perfectly grilled favourites with Mediterranean seasoning.</p>
+             </div>
+
+             </div>
+            <a href="menu.html" class="btn">View Full Menu</a>
+         </section>
+
+           <section id="booking" class="booking">
+            <div class="booking-content">
+                <h2>Reserve Your Table</h2>
+                <p>Gather around, enjoy good food and make wonderful memories with us.</p>
+
+             <form>
+                <label for="people">Number of People</label>
+                <input type="number" id="people"
+                   min="1" max="20"
+                   placeholder="Enter number of guests" required>
+                <label for="tables">Number of Tables</label>
+                 <input type="number" id="tables"
+                   min="1" 
+                   placeholder="Enter number of tables" required>
+                 <button type="submit">Request a Table</button>
+             </form>
+            </div>
+        </section>  
+
+
+        <section id="about" class="about">
+
+             <div class="about-image">
+                <img src="images/restaurant.jpg"
+             alt="Warm and welcoming Mediterranean restaurant">
+             </div>
+
+             <div class="about-content">
+                 <h2>Our Story</h2>
+                  <p>  Little Lemon is a family-owned Mediterranean
+                       restaurant based in Chicago, Illinois.
+                       Founded by two Italian brothers, Mario and Adrian,
+                       the restaurant brings together traditional family
+                       recipes and modern Mediterranean flavours.
+
+                       Inspired by Italian, Greek and Turkish cultures,
+                       Little Lemon offers a unique dining experience.
+                  </p>
+             </div>
+
+        </section>
+        
+     
+
+        <section id="contact" class="contact">
+
+            <div class="visit-info">
+                <h2>Visit Us</h2>
+                  <img src="images/restaurant.jpg"
+         alt="Welcoming interior of Little Lemon restaurant">
+                <p>Chicago, Illinois, USA</p>
+                 <p>Opening Hours: Mon - Sun</p>
+             </div>
+            
+             
+             <div class="contact-form">
+                 <h2>Contact Us</h2>
+                 <p>We'd love to hear from you!</p>
+
+            <form>
+                 <label for="name">Name</label>
+                 <input type="text" id="name" name="name"
+                   placeholder="Your name">
+                
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email"
+                placeholder="Your email">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message"
+                placeholder="Your message"></textarea>
+
+                <button type="submit">Send Message</button>
+
+             </form>
+
+        </div>
+
+    </section>
+</main>
+
+    <footer>
+        <div class="footer-logo">
+            <img src="images/logo1.png" alt="little lemon restaurant logo">
+        </div>
+        <p>  Fresh flavours. Family traditions.
+        Mediterranean inspiration</p>
+
+           <div class="footer-copyright">
+        <p>Copyright © 2026 Little Lemon</p>
+    </footer>
+    
+</body>
+</html>
